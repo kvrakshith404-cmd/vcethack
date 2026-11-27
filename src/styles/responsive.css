@@ -1,0 +1,154 @@
+/* KNOWFLOW AI — Responsive Breakpoints (1440px, 1024px, 768px, 390px, 360px) */
+
+.kf-mobile-only {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .kf-tools-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    box-shadow: var(--shadow-md);
+    transform: translateX(0);
+  }
+
+  .kf-tools-panel.collapsed {
+    display: flex;
+    transform: translateX(100%);
+    pointer-events: none;
+  }
+
+  .kf-graph-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .kf-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    box-shadow: var(--shadow-md);
+    transform: translateX(0);
+  }
+
+  .kf-sidebar.mobile-closed {
+    transform: translateX(-100%);
+    pointer-events: none;
+  }
+
+  .kf-sidebar.collapsed {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+  }
+
+  .kf-sidebar.collapsed .kf-brand-name,
+  .kf-sidebar.collapsed .kf-nav-label,
+  .kf-sidebar.collapsed .kf-sidebar-section-title,
+  .kf-sidebar.collapsed .kf-history-block,
+  .kf-sidebar.collapsed .kf-profile-text,
+  .kf-sidebar.collapsed .kf-new-chat-label,
+  .kf-sidebar.collapsed .kf-brand {
+    display: flex;
+  }
+
+  .kf-mobile-only {
+    display: inline-flex;
+  }
+
+  .kf-desktop-collapse-btn {
+    display: none;
+  }
+
+  .kf-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kf-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .kf-main-scroll {
+    padding: 18px 16px 36px;
+  }
+
+  .kf-topbar {
+    padding: 0 12px;
+  }
+
+  .kf-suggestions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kf-grid-2,
+  .kf-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .kf-graph-viewport {
+    min-height: 400px;
+    height: 420px;
+  }
+
+  .kf-journey-step {
+    flex-direction: column;
+  }
+
+  .kf-effort-scale {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .kf-suggestions-grid,
+  .kf-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .kf-search-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .kf-search-controls-left {
+    justify-content: space-between;
+  }
+
+  .kf-submit-arrow {
+    align-self: flex-end;
+  }
+
+  .kf-depth-group {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .kf-depth-btn {
+    flex: 1 1 0;
+    text-align: center;
+    padding: 6px 6px;
+  }
+
+  .kf-tools-panel {
+    width: min(300px, 90vw);
+    min-width: 0;
+  }
+
+  .kf-3d-dock {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .kf-toast-region {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+}
